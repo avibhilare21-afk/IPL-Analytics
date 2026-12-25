@@ -1,0 +1,21 @@
+# Large raw ball-by-ball dataset (excluded due to GitHub file size limits)
+IPL.csv
+
+# Python byte-code and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# IDE and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
