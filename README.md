@@ -17,7 +17,7 @@
 Watch the complete browser recording of the deployed Streamlit dashboard predicting match outcomes and inspecting live ML evaluation diagnostics:
 
 <div align="center">
-  <img src="results/demo_recording.webp" alt="IPL Analytics Dashboard Live Recording" width="95%" style="border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);" />
+  <img src="result/demo_recording.webp" alt="IPL Analytics Dashboard Live Recording" width="95%" style="border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);" />
 </div>
 
 <br/>
@@ -29,11 +29,11 @@ Watch the complete browser recording of the deployed Streamlit dashboard predict
     <tr>
       <td align="center" width="50%">
         <b>🎯 Match Outcome Predictor & Rationale</b><br/>
-        <img src="results/dashboard_prediction.png" alt="Live Match Prediction" width="100%" style="border-radius: 6px;" />
+        <img src="result/dashboard_prediction.png" alt="Live Match Prediction" width="100%" style="border-radius: 6px;" />
       </td>
       <td align="center" width="50%">
         <b>📊 Model Performance & ML Diagnostics</b><br/>
-        <img src="results/dashboard_performance.png" alt="Model Performance Dashboard" width="100%" style="border-radius: 6px;" />
+        <img src="result/dashboard_performance.png" alt="Model Performance Dashboard" width="100%" style="border-radius: 6px;" />
       </td>
     </tr>
   </table>
@@ -187,21 +187,21 @@ All figures below are automatically generated and saved by [`train_model.py`](fi
     <tr>
       <td align="center" width="50%">
         <b>🎯 Confusion Matrix (Holdout Test Set)</b><br/>
-        <img src="results/confusion_matrix.png" alt="Confusion Matrix" width="100%" />
+        <img src="result/confusion_matrix.png" alt="Confusion Matrix" width="100%" />
       </td>
       <td align="center" width="50%">
         <b>📈 ROC Curves Comparison</b><br/>
-        <img src="results/roc_curve.png" alt="ROC Curves" width="100%" />
+        <img src="result/roc_curve.png" alt="ROC Curves" width="100%" />
       </td>
     </tr>
     <tr>
       <td align="center" width="50%">
         <b>🌲 Pre-Match Feature Importance</b><br/>
-        <img src="results/feature_importance.png" alt="Feature Importance" width="100%" />
+        <img src="result/feature_importance.png" alt="Feature Importance" width="100%" />
       </td>
       <td align="center" width="50%">
         <b>🔮 Team Clusters by Playing Style</b><br/>
-        <img src="results/team_clusters.png" alt="Team Clusters" width="100%" />
+        <img src="result/team_clusters.png" alt="Team Clusters" width="100%" />
       </td>
     </tr>
   </table>
