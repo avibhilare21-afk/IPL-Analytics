@@ -218,7 +218,7 @@ Using team-level aggregates (`Win_Rate`, `Avg_Runs`, and `Avg_Wickets`), we eval
 - $k=5$: Inertia = 9.2854 | Silhouette = 0.3469
 
 <div align="center">
-  <img src="results/kmeans_elbow_silhouette.png" alt="KMeans Elbow and Silhouette Plot" width="85%" />
+  <img src="result/kmeans_elbow_silhouette.png" alt="KMeans Elbow and Silhouette Plot" width="85%" />
 </div>
 
 ### Cluster Characterization:
