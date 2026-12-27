@@ -127,7 +127,7 @@ To eliminate arbitrary perspective bias (e.g. if Team A was always batting first
 
 ## 📈 Model Comparison & Benchmark Results
 
-All metrics below are generated from actual runs and exported to [`results/metrics.csv`](file:///c:/Users/Shashank/OneDrive/Desktop/IPL-Analytics/results/metrics.csv).
+All metrics below are generated from actual runs and exported to [`results/metrics.csv`](https://github.com/avibhilare21-afk/IPL-Analytics/blob/main/result/metrics.csv).
 
 ### Primary Comparison Table (`results/metrics.csv`)
 
