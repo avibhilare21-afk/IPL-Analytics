@@ -230,7 +230,7 @@ Using team-level aggregates (`Win_Rate`, `Avg_Runs`, and `Avg_Wickets`), we eval
 
 ## 📓 Exploratory Data Analysis (`notebooks/eda.ipynb`)
 
-A fully executed Jupyter notebook [`notebooks/eda.ipynb`](file:///c:/Users/Shashank/OneDrive/Desktop/IPL-Analytics/notebooks/eda.ipynb) provides foundational cricket domain analysis:
+A fully executed Jupyter notebook [`notebooks/eda.ipynb`]() provides foundational cricket domain analysis:
 1. **Data Completeness**: Confirms 0 null values across match metadata; isolates 24 rain-abandoned fixtures.
 2. **Franchise Win Rates**: Identifies CSK and MI as long-term frontrunners (>54% over 250+ games).
 3. **Toss Tactical Evolution**: Documents the dramatic tactical shift from ~50% bat/field in 2008 to >80% fielding/chasing in modern seasons.
