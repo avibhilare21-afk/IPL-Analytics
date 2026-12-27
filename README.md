@@ -57,7 +57,7 @@ The model is trained on a comprehensive historical match dataset covering **1,19
   - `Rising Pune Supergiants` ➔ `Rising Pune Supergiant`
   - `Royal Challengers Bangalore` ➔ `Royal Challengers Bengaluru`
 - **Data Source**: Ball-by-ball delivery tables and match metadata are curated from [Cricsheet Men's IPL CSV Dataset](https://cricsheet.org/downloads/ipl_male_csv.zip) and community repositories on [Kaggle IPL Complete Dataset](https://www.kaggle.com/datasets).
-- **File Handling**: Due to GitHub file size limits (>100MB for raw ball-by-ball tables), `IPL.csv` is excluded via `.gitignore`. If `IPL.csv` is dropped into the root folder, [`train_model.py`](file:///c:/Users/Shashank/OneDrive/Desktop/IPL-Analytics/train_model.py) automatically processes and aggregates it; otherwise, the pipeline falls back gracefully to the bundled preprocessed [`match_history.pkl`](file:///c:/Users/Shashank/OneDrive/Desktop/IPL-Analytics/match_history.pkl).
+- **File Handling**: Due to GitHub file size limits (>100MB for raw ball-by-ball tables), `IPL.csv` is excluded via `.gitignore`. If `IPL.csv` is dropped into the root folder, [`train_model.py`](https://github.com/avibhilare21-afk/IPL-Analytics/blob/main/train_model.py) automatically processes and aggregates it; otherwise, the pipeline falls back gracefully to the bundled preprocessed [`match_history.pkl`]().
 
 ---
 
