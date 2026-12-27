@@ -180,7 +180,7 @@ We perform 5-fold cross-validation using `TimeSeriesSplit` on chronological trai
 
 ## 📊 Diagnostic Visualizations
 
-All figures below are automatically generated and saved by [`train_model.py`](file:///c:/Users/Shashank/OneDrive/Desktop/IPL-Analytics/train_model.py) in the [`results/`](file:///c:/Users/Shashank/OneDrive/Desktop/IPL-Analytics/results) directory:
+All figures below are automatically generated and saved by [`train_model.py`](https://github.com/avibhilare21-afk/IPL-Analytics/blob/main/train_model.py) in the [`results/`](file:///c:/Users/Shashank/OneDrive/Desktop/IPL-Analytics/results) directory:
 
 <div align="center">
   <table>
