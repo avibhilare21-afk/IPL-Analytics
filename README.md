@@ -65,7 +65,7 @@ The model is trained on a comprehensive historical match dataset covering **1,19
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/Shashank-Jadhav9718/IPL-Analytics.git
+git clone https://github.com/avibhilare21-afk/IPL-Analytics.git
 cd IPL-Analytics
 ```
 
